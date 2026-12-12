@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/ayushcode191/DSA-Problems/tree/main/0027-remove-element/) | Easy |
 | [0042-trapping-rain-water](https://github.com/ayushcode191/DSA-Problems/tree/main/0042-trapping-rain-water/) | Hard |
 | [0055-jump-game](https://github.com/ayushcode191/DSA-Problems/tree/main/0055-jump-game/) | Medium |
+| [0056-merge-intervals](https://github.com/ayushcode191/DSA-Problems/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/ayushcode191/DSA-Problems/tree/main/0075-sort-colors/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ayushcode191/DSA-Problems/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0118-pascals-triangle](https://github.com/ayushcode191/DSA-Problems/tree/main/0118-pascals-triangle/) | Easy |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/ayushcode191/DSA-Problems/tree/main/0015-3sum/) | Medium |
+| [0056-merge-intervals](https://github.com/ayushcode191/DSA-Problems/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/ayushcode191/DSA-Problems/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/ayushcode191/DSA-Problems/tree/main/0169-majority-element/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/ayushcode191/DSA-Problems/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -372,4 +374,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayushcode191/DSA-Problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0056-merge-intervals](https://github.com/ayushcode191/DSA-Problems/tree/main/0056-merge-intervals/) | Medium |
 <!---LeetCode Topics End-->
